@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ar="المكتبة، تلاوات ودروس مسجّلة | تِبْيان" data-en="Library، recitations &amp; recorded lessons | Tibyan">المكتبة، تلاوات ودروس مسجّلة | تِبْيان</title>
+<meta name="description" content="تلاوات صوتية كاملة ودروس مسجّلة في التجويد والتحفيظ، مفتوحة للجميع بلا تسجيل ولا اشتراك.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Amiri+Quran&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div class="beta-bar">
+  <span data-ar="نسخة تجريبية (بيتا): التلاوات المعروضة هنا نماذج مؤقتة تُستبدل بتسجيلات المعلّم." data-en="Beta preview: the recitations here are temporary samples, to be replaced by the teacher's own recordings.">نسخة تجريبية (بيتا): التلاوات المعروضة هنا نماذج مؤقتة تُستبدل بتسجيلات المعلّم.</span>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#14523C"/>
+        <g fill="none" stroke="#E9D6A8" stroke-width="2.2" stroke-linejoin="round">
+          <rect x="18" y="18" width="28" height="28"/>
+          <rect x="18" y="18" width="28" height="28" transform="rotate(45 32 32)"/>
+        </g>
+        <circle cx="32" cy="32" r="4.4" fill="#C8A44D"/>
+      </svg>
+      <span class="brand__txt">
+        <span class="brand__name" data-ar="تِبْيان" data-en="Tibyan">تِبْيان</span>
+        <span class="brand__sub">Quran Online</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="services.html" data-ar="الدروس والأسعار" data-en="Lessons &amp; pricing">الدروس والأسعار</a>
+      <a href="library.html" aria-current="page" data-ar="المكتبة" data-en="Library">المكتبة</a>
+      <a href="about.html" data-ar="عن المعلّم" data-en="The teacher">عن المعلّم</a>
+      <a href="booking.html" data-ar="احجز وادفع" data-en="Book &amp; pay">احجز وادفع</a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--go btn--sm" href="booking.html?program=trial" data-ar="حصة مجانية" data-en="Free session">حصة مجانية</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-ar-aria="القائمة" data-en-aria="Menu" aria-label="القائمة"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="crumbs">
+      <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <span>/</span>
+      <span data-ar="المكتبة" data-en="Library">المكتبة</span>
+    </div>
+    <h1 data-ar="المكتبة مفتوحة، بلا حساب ولا اشتراك" data-en="The library is open, no account, no subscription">المكتبة مفتوحة، بلا حساب ولا اشتراك</h1>
+    <p data-ar="التلاوات والدروس هنا متاحة لأي زائر. لا نطلب بريدك مقابلها، ولا نخفي نصفها خلف تسجيل. اسمع، واحكم على الأداء قبل أن تدفع دينارًا." data-en="Everything here is available to any visitor. We do not ask for your email in exchange, and we do not hide half of it behind a signup. Listen, and judge the delivery before you pay a dinar.">التلاوات والدروس هنا متاحة لأي زائر. لا نطلب بريدك مقابلها، ولا نخفي نصفها خلف تسجيل. اسمع، واحكم على الأداء قبل أن تدفع دينارًا.</p>
+  </div>
+</section>
+
+<!-- ================= AUDIO ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-ar="تلاوات" data-en="Recitations">تلاوات</span>
+      <h2 data-ar="استمع الآن" data-en="Listen now">استمع الآن</h2>
+      <p data-ar="ست تلاوات مرتّلة برواية حفص عن عاصم. اختر واحدة من القائمة وسيبدأ التشغيل هنا مباشرة." data-en="Six murattal recitations in the riwayah of Hafs ʿan ʿĀsim. Pick one from the list and it plays right here.">ست تلاوات مرتّلة برواية حفص عن عاصم. اختر واحدة من القائمة وسيبدأ التشغيل هنا مباشرة.</p>
+    </div>
+
+    <div class="player reveal" style="max-inline-size:760px">
+      <div class="player__now">
+        <button class="play-btn" type="button" data-ar-aria="تشغيل أو إيقاف" data-en-aria="Play or pause" aria-label="تشغيل أو إيقاف">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>
+        </button>
+        <div class="player__meta">
+          <div class="player__title" data-ar="اختر تلاوة للاستماع" data-en="Pick a recitation to play">اختر تلاوة للاستماع</div>
+          <div class="player__sub" data-ar="ست تلاوات، تشغيل مباشر بلا تحميل" data-en="Six recitations, streams here, nothing to download">ست تلاوات، تشغيل مباشر بلا تحميل</div>
+        </div>
+        <div class="player__times"><span class="js-cur">0:00</span> / <span class="js-dur">0:00</span></div>
+      </div>
+      <div class="seek">
+        <div class="seek__bar" data-ar-aria="شريط التقدم" data-en-aria="Seek bar" aria-label="شريط التقدم">
+          <div class="seek__track"><div class="seek__fill"></div></div>
+          <div class="seek__knob"></div>
+        </div>
+      </div>
+      <ul class="tracks">
+        <li><button class="track" type="button" data-src="assets/media/demo-fatiha.mp3"
+            data-ar="سورة الفاتحة" data-en="Surah Al-Fatihah" data-sub-ar="مرتّل، برواية حفص" data-sub-en="Murattal، riwayat Hafs">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="سورة الفاتحة" data-en="Surah Al-Fatihah">سورة الفاتحة</span>
+              <span class="track__d" data-ar="٧ آيات، كاملة" data-en="7 verses، complete">٧ آيات، كاملة</span>
+            </span><span class="track__t">0:57</span></button></li>
+
+        <li><button class="track" type="button" data-src="assets/media/demo-duha.mp3"
+            data-ar="سورة الضحى" data-en="Surah Ad-Duha" data-sub-ar="مرتّل، برواية حفص" data-sub-en="Murattal، riwayat Hafs">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="سورة الضحى" data-en="Surah Ad-Duha">سورة الضحى</span>
+              <span class="track__d" data-ar="١١ آية، كاملة" data-en="11 verses، complete">١١ آية، كاملة</span>
+            </span><span class="track__t">1:34</span></button></li>
+
+        <li><button class="track" type="button" data-src="assets/media/demo-qisar.mp3"
+            data-ar="قصار السور" data-en="The short surahs" data-sub-ar="الإخلاص، الفلق، الناس" data-sub-en="Al-Ikhlas, Al-Falaq, An-Nas">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="قصار السور" data-en="The short surahs">قصار السور</span>
+              <span class="track__d" data-ar="ثلاث سور، للمبتدئين" data-en="Three surahs، for beginners">ثلاث سور، للمبتدئين</span>
+            </span><span class="track__t">2:20</span></button></li>
+
+        <li><button class="track" type="button" data-src="assets/media/demo-mulk.mp3"
+            data-ar="مطلع سورة الملك" data-en="The opening of Surah Al-Mulk" data-sub-ar="مرتّل، برواية حفص" data-sub-en="Murattal، riwayat Hafs">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="مطلع سورة الملك" data-en="Opening of Surah Al-Mulk">مطلع سورة الملك</span>
+              <span class="track__d" data-ar="مقطع ٣ دقائق" data-en="3-minute excerpt">مقطع ٣ دقائق</span>
+            </span><span class="track__t">3:20</span></button></li>
+
+        <li><button class="track" type="button" data-src="assets/media/demo-yaseen.mp3"
+            data-ar="مطلع سورة يس" data-en="The opening of Surah Ya-Sin" data-sub-ar="مرتّل، برواية حفص" data-sub-en="Murattal، riwayat Hafs">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="مطلع سورة يس" data-en="Opening of Surah Ya-Sin">مطلع سورة يس</span>
+              <span class="track__d" data-ar="مقطع ٣ دقائق" data-en="3-minute excerpt">مقطع ٣ دقائق</span>
+            </span><span class="track__t">3:20</span></button></li>
+
+        <li><button class="track" type="button" data-src="assets/media/demo-kahf.mp3"
+            data-ar="مطلع سورة الكهف" data-en="The opening of Surah Al-Kahf" data-sub-ar="مرتّل، برواية حفص" data-sub-en="Murattal، riwayat Hafs">
+            <span class="track__eq"><span class="eq-bars"><i></i><i></i><i></i></span></span>
+            <span class="track__i">
+              <span class="track__n" data-ar="مطلع سورة الكهف" data-en="Opening of Surah Al-Kahf">مطلع سورة الكهف</span>
+              <span class="track__d" data-ar="مقطع ٣ دقائق، تُقرأ كل جمعة" data-en="3-minute excerpt, read every Friday">مقطع ٣ دقائق، تُقرأ كل جمعة</span>
+            </span><span class="track__t">3:20</span></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-ar="دروس مسجّلة" data-en="Recorded lessons">دروس مسجّلة</span>
+      <h2 data-ar="الدروس، مرتّبة بالموضوع" data-en="The lessons, sorted by topic">الدروس، مرتّبة بالموضوع</h2>
+      <p data-ar="كل درس قائم بذاته، لا يفترض أنك شاهدت ما قبله. اختر ما ينقصك فقط." data-en="Each lesson stands on its own and assumes nothing about what you watched before. Take only what you are missing.">كل درس قائم بذاته، لا يفترض أنك شاهدت ما قبله. اختر ما ينقصك فقط.</p>
+    </div>
+
+    <div class="chips reveal">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true" data-ar="كل الدروس" data-en="All lessons">كل الدروس</button>
+      <button class="chip" type="button" data-filter="tajweed" aria-pressed="false" data-ar="تصحيح التلاوة" data-en="Recitation">تصحيح التلاوة</button>
+      <button class="chip" type="button" data-filter="hifz" aria-pressed="false" data-ar="حفظ ومراجعة" data-en="Memorizing &amp; review">حفظ ومراجعة</button>
+      <button class="chip" type="button" data-filter="plans" aria-pressed="false" data-ar="خطط عملية" data-en="Practical plans">خطط عملية</button>
+      <button class="chip" type="button" data-filter="kids" aria-pressed="false" data-ar="للأطفال وأولياء الأمور" data-en="Kids &amp; parents">للأطفال وأولياء الأمور</button>
+    </div>
+
+    <div class="grid g-4">
+
+      <button class="vid reveal" type="button" data-cat="tajweed" data-video="" data-ar="حكم الإدغام عمليًا" data-en="Idgham, applied in practice">
+        <span class="vid__thumb">
+          <img src="assets/img/mosque-arches.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">11:24</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="حكم الإدغام عمليًا" data-en="Idgham, applied in practice">حكم الإدغام عمليًا</h3>
+          <p data-ar="بالأمثلة من جزء عمّ" data-en="With examples from Juz ʿAmma">بالأمثلة من جزء عمّ</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="1" type="button" data-cat="tajweed" data-video="" data-ar="مخارج الحروف: الحلق" data-en="Articulation points: the throat">
+        <span class="vid__thumb">
+          <img src="assets/img/ceiling.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">14:47</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="مخارج الحروف: الحلق" data-en="Articulation points: the throat">مخارج الحروف: الحلق</h3>
+          <p data-ar="الهمزة والهاء والعين والحاء والغين والخاء" data-en="Hamza, ha, ʿayn, ha, ghayn, kha">الهمزة والهاء والعين والحاء والغين والخاء</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="2" type="button" data-cat="tajweed" data-video="" data-ar="الضاد: الخطأ الأشهر" data-en="The daad: the most common error">
+        <span class="vid__thumb">
+          <img src="assets/img/startile.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">09:31</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="الضاد: الخطأ الأشهر" data-en="The daad: the most common error">الضاد: الخطأ الأشهر</h3>
+          <p data-ar="كيف تسمع الفرق في نطقك أنت" data-en="How to hear the difference in your own reading">كيف تسمع الفرق في نطقك أنت</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="3" type="button" data-cat="tajweed" data-video="" data-ar="المدود ومقاديرها" data-en="The madd lengths, measured">
+        <span class="vid__thumb">
+          <img src="assets/img/hero-reciter.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">12:08</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="المدود ومقاديرها" data-en="The madd lengths, measured">المدود ومقاديرها</h3>
+          <p data-ar="حركتان، أربع، ستّ، بالعدّ لا بالتخمين" data-en="Two counts, four, six, counted, not guessed">حركتان، أربع، ستّ، بالعدّ لا بالتخمين</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" type="button" data-cat="hifz" data-video="" data-ar="كيف تحفظ صفحة وتثبّتها" data-en="How to memorize a page and hold it">
+        <span class="vid__thumb">
+          <img src="assets/img/children-quran.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">08:03</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="كيف تحفظ صفحة وتثبّتها" data-en="How to memorize a page and hold it">كيف تحفظ صفحة وتثبّتها</h3>
+          <p data-ar="طريقة الثلاث مراحل" data-en="The three-stage method">طريقة الثلاث مراحل</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="1" type="button" data-cat="hifz" data-video="" data-ar="لماذا ينسى الحافظ؟" data-en="Why does a hafiz forget?">
+        <span class="vid__thumb">
+          <img src="assets/img/mosque-arches.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">10:55</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="لماذا ينسى الحافظ؟" data-en="Why does a hafiz forget?">لماذا ينسى الحافظ؟</h3>
+          <p data-ar="ثلاثة أسباب، وعلاج كل واحد" data-en="Three causes, and the fix for each">ثلاثة أسباب، وعلاج كل واحد</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="2" type="button" data-cat="plans" data-video="" data-ar="ختمة رمضان في ثلاثين يومًا" data-en="A Ramadan khatmah in thirty days">
+        <span class="vid__thumb">
+          <img src="assets/img/startile.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">06:12</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="ختمة رمضان في ثلاثين يومًا" data-en="A Ramadan khatmah in thirty days">ختمة رمضان في ثلاثين يومًا</h3>
+          <p data-ar="جدول واقعي لمن يعمل" data-en="A realistic schedule for working people">جدول واقعي لمن يعمل</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="3" type="button" data-cat="plans" data-video="" data-ar="عشرون دقيقة يوميًا تكفي" data-en="Twenty minutes a day is enough">
+        <span class="vid__thumb">
+          <img src="assets/img/ceiling.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">07:44</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="عشرون دقيقة يوميًا تكفي" data-en="Twenty minutes a day is enough">عشرون دقيقة يوميًا تكفي</h3>
+          <p data-ar="كيف توزّعها بين حفظ ومراجعة" data-en="How to split them between new and review">كيف توزّعها بين حفظ ومراجعة</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" type="button" data-cat="kids" data-video="" data-ar="طفلي يرفض الحفظ" data-en="My child refuses to memorize">
+        <span class="vid__thumb">
+          <img src="assets/img/children-quran.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">13:19</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="طفلي يرفض الحفظ" data-en="My child refuses to memorize">طفلي يرفض الحفظ</h3>
+          <p data-ar="لأولياء الأمور، ما يصلح وما يضرّ" data-en="For parents، what works and what backfires">لأولياء الأمور، ما يصلح وما يضرّ</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="1" type="button" data-cat="kids" data-video="" data-ar="القاعدة النورانية: الدرس الأول" data-en="Nourania primer: lesson one">
+        <span class="vid__thumb">
+          <img src="assets/img/startile.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">18:02</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="القاعدة النورانية: الدرس الأول" data-en="Nourania primer: lesson one">القاعدة النورانية: الدرس الأول</h3>
+          <p data-ar="الحروف المفردة، بصوت واضح وبطيء" data-en="Single letters, clearly and slowly">الحروف المفردة، بصوت واضح وبطيء</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="2" type="button" data-cat="hifz" data-video="" data-ar="جدول المراجعة الأسبوعي" data-en="The weekly review table">
+        <span class="vid__thumb">
+          <img src="assets/img/hero-reciter.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">05:37</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="جدول المراجعة الأسبوعي" data-en="The weekly review table">جدول المراجعة الأسبوعي</h3>
+          <p data-ar="ورقة واحدة تعلّقها أمامك" data-en="One sheet you hang in front of you">ورقة واحدة تعلّقها أمامك</p>
+        </span>
+      </button>
+
+      <button class="vid reveal" data-d="3" type="button" data-cat="plans" data-video="" data-ar="من أين يبدأ من لا يقرأ العربية" data-en="Where to start if you cannot read Arabic">
+        <span class="vid__thumb">
+          <img src="assets/img/mosque-arches.jpg" alt="" loading="lazy">
+          <span class="vid__play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.4-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3c-.7-.4-1.6.1-1.6.9Z"/></svg></span>
+          <span class="vid__len">09:58</span>
+        </span>
+        <span class="vid__body">
+          <h3 data-ar="من أين يبدأ من لا يقرأ العربية" data-en="Where to start if you cannot read Arabic">من أين يبدأ من لا يقرأ العربية</h3>
+          <p data-ar="خطة ستة أسابيع للمبتدئ تمامًا" data-en="A six-week plan for the absolute beginner">خطة ستة أسابيع للمبتدئ تمامًا</p>
+        </span>
+      </button>
+
+    </div>
+
+    <div class="note reveal" style="margin-block-start:30px;max-inline-size:74ch">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.01"/></svg>
+      <p data-ar="في هذه النسخة التجريبية بطاقات الدروس تفتح نافذة فارغة، لأن الفيديوهات لم تُرفع بعد. عند رفعها يُوضع معرّف يوتيوب في السمة data-video لكل بطاقة فتعمل مباشرة." data-en="In this beta the lesson cards open an empty window because the videos are not uploaded yet. Once they are, putting the YouTube ID in each card's data-video attribute makes them work immediately.">في هذه النسخة التجريبية بطاقات الدروس تفتح نافذة فارغة، لأن الفيديوهات لم تُرفع بعد. عند رفعها يُوضع معرّف يوتيوب في السمة data-video لكل بطاقة فتعمل مباشرة.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="cta-band__panel reveal">
+    <h2 data-ar="الدروس تشرح. الحصة تُصحّح." data-en="A lesson explains. A session corrects.">الدروس تشرح. الحصة تُصحّح.</h2>
+    <p data-ar="مهما شاهدت، لن تعرف خطأك في نطق حرف واحد حتى يسمعك أحد ويوقفك عنده. عشرون دقيقة مجانية تكفي لتعرف أين أنت." data-en="However much you watch, you will not know your error on a single letter until someone hears you and stops you at it. Twenty free minutes are enough to find out where you stand.">مهما شاهدت، لن تعرف خطأك في نطق حرف واحد حتى يسمعك أحد ويوقفك عنده. عشرون دقيقة مجانية تكفي لتعرف أين أنت.</p>
+    <div class="btn-row">
+      <a class="btn btn--light btn--lg" href="booking.html?program=trial" data-ar="احجز الحصة المجانية" data-en="Book the free session">احجز الحصة المجانية</a>
+      <a class="btn btn--ghost btn--lg" href="services.html" data-ar="اطّلع على الأسعار" data-en="See the pricing">اطّلع على الأسعار</a>
+    </div>
+  </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="site-foot__panel">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="margin-block-end:14px">
+            <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#14523C"/>
+              <g fill="none" stroke="#E9D6A8" stroke-width="2.2" stroke-linejoin="round">
+                <rect x="18" y="18" width="28" height="28"/>
+                <rect x="18" y="18" width="28" height="28" transform="rotate(45 32 32)"/>
+              </g>
+              <circle cx="32" cy="32" r="4.4" fill="#C8A44D"/>
+            </svg>
+            <span class="brand__txt">
+              <span class="brand__name" data-ar="تِبْيان" data-en="Tibyan">تِبْيان</span>
+              <span class="brand__sub">Quran Online</span>
+            </span>
+          </div>
+          <p data-ar="دروس قرآن فردية خاصة أونلاين لجميع الأعمار والمستويات، للذكور والإناث، مع معلّم مجاز برواية حفص عن عاصم بسند متصل." data-en="Private one-to-one online Quran lessons for all ages and levels, for men and women, with a teacher certified in Hafs ʿan ʿĀsim with a connected sanad.">دروس قرآن فردية خاصة أونلاين لجميع الأعمار والمستويات، للذكور والإناث، مع معلّم مجاز برواية حفص عن عاصم بسند متصل.</p>
+          <div class="socials">
+            <a class="js-wa" href="https://wa.me/962789864914" target="_blank" rel="noopener" data-ar-aria="واتساب" data-en-aria="WhatsApp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.8-.6-3-1.3-5-4.4-5.2-4.6-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.1.3.7 1.2 1.5 1.9 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1l.9-1c.2-.2.4-.2.6-.1l2 1c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg></a>
+            <a href="#" data-ar-aria="يوتيوب" data-en-aria="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2s-.2-1.4-.8-2c-.8-.8-1.6-.8-2-.9C16 4 12 4 12 4h-.1s-4 0-6.8.3c-.4 0-1.2 0-2 .9-.6.6-.8 2-.8 2S2 8.8 2 10.5v1.6c0 1.6.2 3.3.2 3.3s.2 1.4.8 2c.8.8 1.8.8 2.2.9 1.6.1 6.8.2 6.8.2s4 0 6.8-.3c.4 0 1.2 0 2-.9.6-.6.8-2 .8-2s.2-1.6.2-3.3v-1.6c0-1.6-.2-3.3-.2-3.3ZM9.9 14.6V8.9l5.2 2.9-5.2 2.8Z"/></svg></a>
+            <a href="#" data-ar-aria="تيليجرام" data-en-aria="Telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.8 19c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.7-7.9c.4-.3-.1-.5-.6-.2L6.7 12.9l-4.6-1.4c-1-.3-1-1 .2-1.5l18-6.9c.8-.3 1.6.2 1.6 1.2Z"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <div class="foot-h" data-ar="الدروس" data-en="Lessons">الدروس</div>
+          <ul class="foot-list">
+            <li><a href="services.html#hifz" data-ar="حفظ جديد" data-en="New memorization">حفظ جديد</a></li>
+            <li><a href="services.html#muraja" data-ar="مراجعة وتثبيت الحفظ" data-en="Review &amp; consolidation">مراجعة وتثبيت الحفظ</a></li>
+            <li><a href="services.html#tilawa" data-ar="تصحيح التلاوة" data-en="Recitation correction">تصحيح التلاوة</a></li>
+            <li><a href="services.html#nourania" data-ar="القاعدة النورانية" data-en="Nourania primer">القاعدة النورانية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="foot-h" data-ar="الموقع" data-en="Site">الموقع</div>
+          <ul class="foot-list">
+            <li><a href="library.html" data-ar="المكتبة" data-en="Library">المكتبة</a></li>
+            <li><a href="about.html" data-ar="عن المعلّم" data-en="The teacher">عن المعلّم</a></li>
+            <li><a href="services.html#pricing" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+            <li><a href="services.html#policy" data-ar="سياسة الدفع والاسترجاع" data-en="Payment &amp; refund policy">سياسة الدفع والاسترجاع</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="foot-h" data-ar="للتواصل والحجز" data-en="Contact &amp; booking">للتواصل والحجز</div>
+          <ul class="foot-list">
+            <li><a class="js-wa" href="https://wa.me/962789864914" target="_blank" rel="noopener"><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <span class="js-wa-num" dir="ltr">+962 78 986 4914</span></a></li>
+            <li><span data-ar="أوقات مرنة تناسب مختلف الدول" data-en="Flexible hours across time zones">أوقات مرنة تناسب مختلف الدول</span></li>
+            <li><span data-ar="طلاب من جميع دول العالم" data-en="Students from all over the world">طلاب من جميع دول العالم</span></li>
+            <li><span data-ar="الأردن، بتوقيت ‎GMT+3" data-en="Jordan، GMT+3">الأردن، بتوقيت ‎GMT+3</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="foot-bar">
+        <span data-ar-html="© <span class=&quot;js-year&quot;></span> تِبْيان. نسخة تجريبية." data-en-html="© <span class=&quot;js-year&quot;></span> Tibyan. Beta preview.">© <span class="js-year"></span> تِبْيان. نسخة تجريبية.</span>
+        <span data-ar="تعلَّم القرآن بإتقان، مع متابعة فردية ومنهج مناسب لمستواك." data-en="Learn the Quran properly, with personal follow-up and a plan that fits your level.">تعلَّم القرآن بإتقان، مع متابعة فردية ومنهج مناسب لمستواك.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="videoModal" role="dialog" aria-modal="true">
+  <div class="modal__box">
+    <div class="modal__hd">
+      <h3></h3>
+      <button class="modal__x" type="button" data-ar-aria="إغلاق" data-en-aria="Close" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="modal__body">
+      <div class="modal__frame"></div>
+      <div class="soon">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg>
+          <b data-ar="الفيديو غير مرفوع بعد" data-en="This video is not uploaded yet">الفيديو غير مرفوع بعد</b>
+          <span data-ar="في النسخة النهائية يُعرض الفيديو هنا. لربطه الآن، ضع معرّف يوتيوب في السمة data-video لهذه البطاقة." data-en="In the final build the video plays here. To wire it up now, put the YouTube ID in this card's data-video attribute.">في النسخة النهائية يُعرض الفيديو هنا. لربطه الآن، ضع معرّف يوتيوب في السمة data-video لهذه البطاقة.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

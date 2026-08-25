@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Tessellating khatam (8-point star) lattice. Tiles seamlessly at 100x100.
+       Drawn in white so it can be laid over dark surfaces at low opacity. -->
+  <g fill="none" stroke="#ffffff" stroke-width="1" stroke-linejoin="round">
+    <!-- centre star -->
+    <rect x="30" y="30" width="40" height="40"/>
+    <rect x="30" y="30" width="40" height="40" transform="rotate(45 50 50)"/>
+    <!-- corner stars (quarters meet across tile seams) -->
+    <rect x="-20" y="-20" width="40" height="40"/>
+    <rect x="-20" y="-20" width="40" height="40" transform="rotate(45 0 0)"/>
+    <rect x="80" y="-20" width="40" height="40"/>
+    <rect x="80" y="-20" width="40" height="40" transform="rotate(45 100 0)"/>
+    <rect x="-20" y="80" width="40" height="40"/>
+    <rect x="-20" y="80" width="40" height="40" transform="rotate(45 0 100)"/>
+    <rect x="80" y="80" width="40" height="40"/>
+    <rect x="80" y="80" width="40" height="40" transform="rotate(45 100 100)"/>
+    <!-- connecting ribs -->
+    <path d="M20 0 L30 10 M80 0 L70 10 M0 20 L10 30 M100 20 L90 30
+             M20 100 L30 90 M80 100 L70 90 M0 80 L10 70 M100 80 L90 70"/>
+  </g>
+</svg>

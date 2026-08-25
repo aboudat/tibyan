@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Khatam lattice in ink, for laying over light surfaces at very low opacity. -->
+  <g fill="none" stroke="#14523C" stroke-width="0.9" stroke-linejoin="round">
+    <rect x="36" y="36" width="48" height="48"/>
+    <rect x="36" y="36" width="48" height="48" transform="rotate(45 60 60)"/>
+    <rect x="-24" y="-24" width="48" height="48"/>
+    <rect x="-24" y="-24" width="48" height="48" transform="rotate(45 0 0)"/>
+    <rect x="96" y="-24" width="48" height="48"/>
+    <rect x="96" y="-24" width="48" height="48" transform="rotate(45 120 0)"/>
+    <rect x="-24" y="96" width="48" height="48"/>
+    <rect x="-24" y="96" width="48" height="48" transform="rotate(45 0 120)"/>
+    <rect x="96" y="96" width="48" height="48"/>
+    <rect x="96" y="96" width="48" height="48" transform="rotate(45 120 120)"/>
+    <path d="M24 0 36 12 M96 0 84 12 M0 24 12 36 M120 24 108 36
+             M24 120 36 108 M96 120 84 108 M0 96 12 84 M120 96 108 84"/>
+  </g>
+</svg>

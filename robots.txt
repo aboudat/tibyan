@@ -1,0 +1,5 @@
+# Beta preview. Prices and bank details are still provisional, so the site is
+# kept out of search results for now. Delete this file (or change Disallow to
+# an empty value) the day it goes live for real.
+User-agent: *
+Disallow: /
